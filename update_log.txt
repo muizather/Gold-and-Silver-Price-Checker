@@ -456,3 +456,4 @@
 [2026-11-27T19:45:49.025Z] Updated prices - Gold: 378468.58 PKR/Tola, Silver: 4531.13 PKR/Tola
 [2026-11-30T18:06:59.744Z] Updated prices - Gold: 377053.11 PKR/Tola, Silver: 4475.21 PKR/Tola
 [2026-11-30T23:53:10.926Z] Updated prices - Gold: 375511.92 PKR/Tola, Silver: 4451.35 PKR/Tola
+[2026-12-02T00:57:13.054Z] Updated prices - Gold: 372253.81 PKR/Tola, Silver: 4449.10 PKR/Tola
